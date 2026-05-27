@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Aspire | Schedule a Consultation</title>
+  <meta name="description" content="Get in touch with Aspire to discuss your real estate, supply chain, or management consultancy needs. We respond within one business day." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ─── HEADER ─────────────────────────────── -->
+  <header id="header">
+    <div class="container">
+      <nav class="nav-inner">
+        <a href="index.html" class="nav-logo">Aspire<span>.</span></a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html" class="btn btn-primary" style="padding:10px 22px;font-size:0.88rem;">Schedule a Call</a></li>
+        </ul>
+        <button class="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <button class="mobile-menu-close" aria-label="Close menu"><i class="fas fa-times"></i></button>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="btn btn-primary" style="font-size:1rem;">Schedule a Call</a>
+  </div>
+
+  <main>
+
+    <!-- ─── PAGE HERO ─────────────────────────── -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <i class="fas fa-chevron-right"></i>
+          <span>Contact</span>
+        </div>
+        <h1 class="fade-up">Get in Touch with Aspire</h1>
+        <p class="fade-up delay-1">We respond to every enquiry within one business day. There's no obligation, and no hard sell — just an honest conversation about how we can help.</p>
+      </div>
+    </section>
+
+    <!-- ─── CONTACT SECTION ───────────────────── -->
+    <section class="contact-page">
+      <div class="container">
+        <div class="contact-page-grid">
+
+          <!-- Form -->
+          <div class="contact-page-form fade-up">
+            <h2>Send Us a Message</h2>
+            <p>Complete the form below and a member of our team will be in touch shortly.</p>
+            <form class="aspire-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="first-name">First Name</label>
+                  <input type="text" id="first-name" name="first_name" placeholder="First name" required />
+                  <span class="error-msg">This field is required.</span>
+                </div>
+                <div class="form-group">
+                  <label for="last-name">Last Name</label>
+                  <input type="text" id="last-name" name="last_name" placeholder="Last name" required />
+                  <span class="error-msg">This field is required.</span>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email-contact">Email Address</label>
+                  <input type="email" id="email-contact" name="email" placeholder="you@company.com" required />
+                  <span class="error-msg">Please enter a valid email address.</span>
+                </div>
+                <div class="form-group">
+                  <label for="phone-contact">Phone Number <span style="font-weight:400;color:var(--grey-400)">(optional)</span></label>
+                  <input type="tel" id="phone-contact" name="phone" placeholder="+1 (555) 000-0000" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="company">Company / Organisation</label>
+                <input type="text" id="company" name="company" placeholder="Your company name" />
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject / Service of Interest</label>
+                <select id="subject" name="subject" required>
+                  <option value="" disabled selected>Select a service area...</option>
+                  <option value="real-estate">Real Estate Advisory</option>
+                  <option value="supply">General Supply &amp; Logistics</option>
+                  <option value="consulting">Management Consulting</option>
+                  <option value="general">General Enquiry</option>
+                </select>
+                <span class="error-msg">Please select a subject.</span>
+              </div>
+              <div class="form-group">
+                <label for="message-contact">Your Message</label>
+                <textarea id="message-contact" name="message" rows="6" placeholder="Please describe your project, challenge, or enquiry in as much detail as you're comfortable sharing. The more context you provide, the more useful our initial response will be." required></textarea>
+                <span class="error-msg">This field is required.</span>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+                <i class="fas fa-paper-plane"></i> Send Your Message
+              </button>
+              <p style="font-size:0.8rem;color:var(--grey-400);margin-top:12px;text-align:center;">
+                By submitting this form, you agree to our privacy policy. We will never share your details with third parties.
+              </p>
+            </form>
+          </div>
+
+          <!-- Sidebar -->
+          <div class="contact-page-sidebar fade-up delay-2">
+            <h3>Contact Information</h3>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fas fa-location-dot"></i></div>
+              <div class="contact-info-text">
+                <strong>Head Office</strong>
+                <span>1200 Corporate Boulevard, Suite 400<br />New York, NY 10001, United States</span>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fas fa-phone"></i></div>
+              <div class="contact-info-text">
+                <strong>Phone</strong>
+                <span><a href="tel:+18000000000" style="color:var(--purple)">+1 (800) 000-ASPIRE</a></span>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-info-text">
+                <strong>Email</strong>
+                <span><a href="mailto:hello@aspire-group.com" style="color:var(--purple)">hello@aspire-group.com</a></span>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fas fa-clock"></i></div>
+              <div class="contact-info-text">
+                <strong>Working Hours</strong>
+                <span>Monday – Friday<br />8:00 AM – 6:00 PM (EST)</span>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fas fa-reply"></i></div>
+              <div class="contact-info-text">
+                <strong>Response Time</strong>
+                <span>We respond to all enquiries within one business day.</span>
+              </div>
+            </div>
+
+            <div class="map-placeholder">
+              <img
+                src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=600&q=80"
+                alt="Map showing Aspire office location in New York"
+                loading="lazy"
+              />
+              <div class="map-placeholder-overlay">
+                <i class="fas fa-location-dot"></i>
+              </div>
+            </div>
+
+            <div style="margin-top:32px;">
+              <p style="font-size:0.9rem;font-weight:600;color:var(--black);margin-bottom:16px;font-family:'Poppins',sans-serif;">Connect with Us</p>
+              <div style="display:flex;gap:12px;">
+                <a href="#" style="width:40px;height:40px;border-radius:50%;background:var(--grey-100);display:flex;align-items:center;justify-content:center;color:var(--grey-600);font-size:0.9rem;transition:var(--transition);" onmouseover="this.style.background='#7C3AED';this.style.color='white'" onmouseout="this.style.background='var(--grey-100)';this.style.color='var(--grey-600)'" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" style="width:40px;height:40px;border-radius:50%;background:var(--grey-100);display:flex;align-items:center;justify-content:center;color:var(--grey-600);font-size:0.9rem;transition:var(--transition);" onmouseover="this.style.background='#7C3AED';this.style.color='white'" onmouseout="this.style.background='var(--grey-100)';this.style.color='var(--grey-600)'" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" style="width:40px;height:40px;border-radius:50%;background:var(--grey-100);display:flex;align-items:center;justify-content:center;color:var(--grey-600);font-size:0.9rem;transition:var(--transition);" onmouseover="this.style.background='#7C3AED';this.style.color='white'" onmouseout="this.style.background='var(--grey-100)';this.style.color='var(--grey-600)'" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── FOOTER ────────────────────────────── -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo-dark">Aspire<span style="color:var(--purple)">.</span></a>
+          <p>A multi-disciplinary professional firm delivering integrated expertise across real estate, supply chain, and management consultancy since 2002.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#real-estate">Real Estate</a></li>
+            <li><a href="services.html#supply">General Supply</a></li>
+            <li><a href="services.html#consulting">Consulting</a></li>
+            <li><a href="contact.html">Get a Quote</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:hello@aspire-group.com">hello@aspire-group.com</a></li>
+            <li><a href="tel:+18000000000">+1 (800) 000-ASPIRE</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2025 Aspire Group. All rights reserved.</span>
+        <a href="#" class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">
+          <i class="fas fa-arrow-up"></i> Back to top
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+  <script src="js/main.js"></script>
+</body>
+</html>
